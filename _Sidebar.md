@@ -8,4 +8,4 @@
 * [Отчеты](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Отчеты)
 
 ### Правила
-* 
+* [Задачи и роли команды](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Задачи-и-роли-для-команды)
