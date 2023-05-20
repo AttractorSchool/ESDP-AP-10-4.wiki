@@ -6,3 +6,6 @@
 ### Проектная документация
 * [Техническое задание](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Техническое-задание)
 * [Отчеты](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Отчеты)
+
+### Правила
+* 
