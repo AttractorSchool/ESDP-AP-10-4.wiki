@@ -9,5 +9,6 @@
 
 ### Правила
 * [Как правильно составлять коммиты](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Как-правильно-составлять-коммиты)
+* [Как составить тикет](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Как-составить-тикет)
 * [Основные задачи и роли команды](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Основные-задачи-и-роли-для-команды)
 * [Описание этапов работы команды](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Описание-этапов-работы-команды.)
