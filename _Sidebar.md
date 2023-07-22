@@ -7,9 +7,6 @@
 * [Техническое задание](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Техническое-задание)
 * [Отчеты](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Отчеты)
 
-### Библиотека
-* [Django](w)
-
 ### Правила
 * [Как правильно составлять коммиты](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Как-правильно-составлять-коммиты)
 * [Как составить тикет](https://github.com/AttractorSchool/ESDP-AP-10-4/wiki/Как-составить-тикет)
